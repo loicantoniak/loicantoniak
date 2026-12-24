@@ -4,6 +4,8 @@ Développeur full-stack chez [Olystic](https://olysticworks.com), cabinet de con
 
 J'y suis entré en alternance, côté front-end, pendant ma formation OpenClassrooms. Le reste est venu en travaillant sur le produit : l'API, les données, puis les mises en production.
 
+Pour me joindre : [LinkedIn](https://www.linkedin.com/in/loicantoniak/).
+
 ## La plateforme Olystic
 
 Une entreprise prépare son enquête, l'envoie à ses équipes et lit les résultats dans un tableau de bord. Mon travail couvre tout ce trajet.
@@ -17,7 +19,7 @@ Le code est privé.
 
 ## Haven
 
-Mon projet personnel : une app pour un iPad toujours allumé, qui pilote la maison. Lumières, qualité de l'air, agenda, météo et liste de courses, sans serveur à faire tourner. Elle est écrite en Swift, avec SwiftUI et HomeKit.
+Mon projet personnel : une app pour un iPad toujours allumé, qui pilote la maison. Lumières, qualité de l'air, agenda, météo et liste de courses, sans serveur à faire tourner. Elle est écrite en Swift, avec SwiftUI et HomeKit. Le code est privé pour l'instant.
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="images/accueil-sombre.png"><img src="images/accueil-clair.png" alt="Accueil de Haven : heure, météo, agenda, lumières et scènes" width="100%"></picture>
 
