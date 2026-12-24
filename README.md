@@ -1,8 +1,8 @@
 # Loïc Antoniak
 
-Développeur full-stack chez [Olystic](https://olysticworks.com), une plateforme d'enquêtes RH.
+Développeur full-stack chez [Olystic](https://olysticworks.com), cabinet de conseil en qualité de vie au travail.
 
-Je conçois et développe le produit de bout en bout : interface, API, données et mise en production.
+Je conçois et développe sa plateforme d'enquêtes RH de bout en bout : interface, API, données et mise en production.
 
 | | |
 | :-- | :-- |
